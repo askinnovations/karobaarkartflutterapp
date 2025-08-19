@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "862674861180",
+    "project_id": "karobarkat",
+    "storage_bucket": "karobarkat.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:862674861180:android:6d64fc8f22f6dd01bb1df9",
+        "android_client_info": {
+          "package_name": "com.app.karobarkartapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZMx1Y_ZBE-oEjXEAaek48Hm5kcsrk-Oo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,18 @@
+{
+    "sourceFile": "lib/main.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1754132574138,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1754132574138,
+            "name": "Commit-0",
+            "content": "import 'package:firebase_core/firebase_core.dart';\r\nimport 'package:flutter/material.dart';\r\nimport 'package:flutter/services.dart';\r\nimport 'package:get/get.dart';\r\nimport 'package:get_storage/get_storage.dart';\r\nimport 'package:karobarkart/screens/auth_module/view/splash.dart';\r\nimport 'package:karobarkart/utils/firebase_messaging_service.dart';\r\nimport 'package:responsive_framework/responsive_framework.dart';\r\nimport 'app_binding/app_binding.dart';\r\n\r\nfinal GetStorage getPreference = GetStorage();\r\n\r\nFuture pref() async {\r\n  await GetStorage.init();\r\n}\r\n\r\nvoid main() async {\r\n  await pref();\r\n  WidgetsFlutterBinding.ensureInitialized();\r\n  await Firebase.initializeApp(\r\n    options: const FirebaseOptions(\r\n        apiKey: \"AIzaSyDZMx1Y_ZBE-oEjXEAaek48Hm5kcsrk-Oo\", appId: \"1:862674861180:android:6d64fc8f22f6dd01bb1df9\", messagingSenderId: \"862674861180\", projectId: \"karobarkat\"),\r\n  );\r\n  // await FirebaseNotificationService.requestPermissions();\r\n  await FirebaseNotificationService.initializeService();\r\n  SystemChrome.setPreferredOrientations([\r\n    DeviceOrientation.portraitUp,\r\n    DeviceOrientation.portraitDown,\r\n  ]);\r\n  runApp(const MyApp());\r\n}\r\n\r\nclass MyApp extends StatelessWidget {\r\n  const MyApp({super.key});\r\n\r\n  @override\r\n  Widget build(BuildContext context) {\r\n    return GetMaterialApp(\r\n      debugShowCheckedModeBanner: false,\r\n      initialBinding: AppBinding(),\r\n      theme: ThemeData(\r\n        appBarTheme: const AppBarTheme(scrolledUnderElevation: 0),\r\n        hoverColor: Colors.transparent,\r\n        highlightColor: Colors.transparent,\r\n        splashColor: Colors.transparent,\r\n        scrollbarTheme: ScrollbarThemeData(\r\n          thumbColor: MaterialStateProperty.all(const Color(0xffEA6F00)),\r\n          trackColor: MaterialStateProperty.all(Colors.grey),\r\n        ),\r\n      ),\r\n      builder: (context, child) => ResponsiveBreakpoints.builder(\r\n        child: child!,\r\n        breakpoints: [\r\n          const Breakpoint(start: 0, end: 450, name: MOBILE),\r\n          const Breakpoint(start: 451, end: 800, name: TABLET),\r\n          const Breakpoint(start: 801, end: 1920, name: DESKTOP),\r\n          const Breakpoint(start: 1921, end: double.infinity, name: '4K'),\r\n        ],\r\n      ),\r\n      home: const SplashScreen(),\r\n    );\r\n  }\r\n}\r\n// rupee ₹\r\n/*plugins {\r\n  // ...\r\n\r\n  // Add the dependency for the Google services Gradle plugin\r\n  id 'com.google.gms.google-services' version '4.4.2' apply false\r\n\r\n}*/\r\n"
+        }
+    ]
+}

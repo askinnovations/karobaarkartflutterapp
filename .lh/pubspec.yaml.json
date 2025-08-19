@@ -1,0 +1,22 @@
+{
+    "sourceFile": "pubspec.yaml",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 1,
+            "patches": [
+                {
+                    "date": 1749209265670,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1754634537998,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -2,9 +2,9 @@\n description: \"A new Flutter project.\"\r\n \r\n publish_to: 'none'\r\n \r\n-version: 1.0.3+9\r\n+version: 1.0.3+10\r\n \r\n environment:\r\n   sdk: '>=3.3.0 <4.0.0'\r\n \r\n"
+                }
+            ],
+            "date": 1749209265670,
+            "name": "Commit-0",
+            "content": "name: karobarkart\r\ndescription: \"A new Flutter project.\"\r\n\r\npublish_to: 'none'\r\n\r\nversion: 1.0.3+9\r\n\r\nenvironment:\r\n  sdk: '>=3.3.0 <4.0.0'\r\n\r\ndependencies:\r\n  flutter:\r\n    sdk: flutter\r\n\r\n  cupertino_icons: ^1.0.6\r\n  socket_io_client: ^2.0.3+1\r\n  pin_code_fields: ^8.0.1\r\n  image_picker: ^0.8.7+2\r\n  get: ^4.6.6\r\n  get_storage: ^2.1.1\r\n  flutter_local_notifications:    #ios\r\n  firebase_messaging: #ios\r\n  firebase_core: ^2.24.2 #ios\r\n  permission_handler: ^11.0.1\r\n  elegant_notification: ^2.1.2\r\n\r\n  fluttertoast: ^8.2.3\r\n  animated_text_kit: ^4.2.2\r\n  connectivity_plus: ^5.0.0\r\n  dio: ^5.3.3\r\n  intl:\r\n  responsive_framework: ^1.1.0\r\n  google_fonts: ^6.1.0\r\n  url_launcher: ^6.1.14\r\n  fancy_shimmer_image: ^2.0.3\r\n  flutter_localization: ^0.2.0\r\n  dotted_border: ^2.1.0\r\n  awesome_bottom_bar: ^1.2.4\r\n  octo_image: ^2.0.0\r\n  shimmer: ^3.0.0\r\n  flutter_countdown_timer: ^4.1.0\r\n  flutter_cashfree_pg_sdk: ^2.1.7+37\r\n  geolocator:\r\n  geocoding: ^3.0.0\r\n  http: ^1.2.2\r\n  rename_app: ^1.6.1\r\n\r\n\r\n\r\ndev_dependencies:\r\n  flutter_test:\r\n    sdk: flutter\r\n\r\n  flutter_lints: ^3.0.0\r\n  flutter_launcher_icons: ^0.12.0\r\n\r\nflutter_icons:\r\n  android: \"launcher_icon\"\r\n  ios: true\r\n  image_path: \"assets/icons/logo.png\"\r\n  min_sdk_android: 21 # android min sdk min:16, default 21\r\n  web:\r\n    generate: true\r\n    image_path: \"assets/icons/logo.png\"\r\n    background_color: \"#hexcode\"\r\n    theme_color: \"#hexcode\"\r\n  windows:\r\n    generate: true\r\n    image_path: \"assets/icons/logo.png\"\r\n    icon_size: 48 # min:48, max:256, default: 48\r\n  macos:\r\n    generate: true\r\n    image_path: \"assets/icons/logo.png\"\r\n\r\n\r\n\r\nflutter:\r\n\r\n  uses-material-design: true\r\n\r\n  assets:\r\n    - assets/\r\n    - assets/images/\r\n    - assets/icons/\r\n\r\n  fonts:\r\n    - family: Poppins\r\n      fonts:\r\n        - asset: assets/fonts/Poppins-Black.ttf\r\n          weight: 500\r\n        - asset: assets/fonts/Poppins-Bold.ttf\r\n          weight: 700\r\n        - asset: assets/fonts/Poppins-Bold.ttf\r\n          weight: 800\r\n        - asset: assets/fonts/Poppins-Regular.ttf\r\n          weight: 600\r\n        - asset: assets/fonts/Poppins-Regular.ttf\r\n          weight: 400\r\n        - asset: assets/fonts/Poppins-Medium.ttf\r\n          weight: 700\r\n        - asset: assets/fonts/Poppins-Black.ttf\r\n          weight: 900"
+        }
+    ]
+}

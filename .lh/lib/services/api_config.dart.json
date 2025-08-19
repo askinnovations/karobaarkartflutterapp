@@ -1,0 +1,26 @@
+{
+    "sourceFile": "lib/services/api_config.dart",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 2,
+            "patches": [
+                {
+                    "date": 1754485780727,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1754485790167,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n   static const String allVehicleBrand = \"$baseUrl/admin/all-brands\";\r\n   static const String getAllUserData = \"$baseUrl/user/get-one-user?userId=\";\r\n   static const String getAllWishListVehicle = \"$baseUrl/vehicle/all-wishlist\";\r\n   static const String retrieveVehicles = \"$baseUrl/vehicle/retrive-vehicles\";\r\n-  static const String retrieveVehicles = \"$baseUrl/vehicle/retrive-vehicles\";\r\n+  static const String scrapingAPi = \"$baseUrl/vehicle/retrive-vehicles\";\r\n   static const String searchBudgetVehicle =\r\n       \"$baseUrl/search/filter-price-range\";\r\n   static const String searchBrandVehicle = \"$baseUrl/search/filter-brand\";\r\n   static const String dependentFilter = \"$baseUrl/search/dependent-filter\";\r\n"
+                },
+                {
+                    "date": 1754485805322,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -8,9 +8,9 @@\n   static const String allVehicleBrand = \"$baseUrl/admin/all-brands\";\r\n   static const String getAllUserData = \"$baseUrl/user/get-one-user?userId=\";\r\n   static const String getAllWishListVehicle = \"$baseUrl/vehicle/all-wishlist\";\r\n   static const String retrieveVehicles = \"$baseUrl/vehicle/retrive-vehicles\";\r\n-  static const String scrapingAPi = \"$baseUrl/vehicle/retrive-vehicles\";\r\n+  static const String scrapingAPi = \"$baseUrl/scraping/scraped-vehicles\";\r\n   static const String searchBudgetVehicle =\r\n       \"$baseUrl/search/filter-price-range\";\r\n   static const String searchBrandVehicle = \"$baseUrl/search/filter-brand\";\r\n   static const String dependentFilter = \"$baseUrl/search/dependent-filter\";\r\n"
+                }
+            ],
+            "date": 1754485780727,
+            "name": "Commit-0",
+            "content": "class ApiConfig {\r\n  // static const String baseUrl = \"http://16.171.255.97:5000/api\";\r\n  static const String baseUrl = \"https://api.karobaarkart.com\";\r\n  static const String login = \"$baseUrl/api/user/login\";\r\n  static const String otpVerification = \"$baseUrl/api/user/verification\";\r\n  static const String register = \"$baseUrl/api/user/register\";\r\n  static const String updateProfile = \"$baseUrl/api/user/update-profile\";\r\n  static const String allVehicleBrand = \"$baseUrl/admin/all-brands\";\r\n  static const String getAllUserData = \"$baseUrl/user/get-one-user?userId=\";\r\n  static const String getAllWishListVehicle = \"$baseUrl/vehicle/all-wishlist\";\r\n  static const String retrieveVehicles = \"$baseUrl/vehicle/retrive-vehicles\";\r\n  static const String retrieveVehicles = \"$baseUrl/vehicle/retrive-vehicles\";\r\n  static const String searchBudgetVehicle =\r\n      \"$baseUrl/search/filter-price-range\";\r\n  static const String searchBrandVehicle = \"$baseUrl/search/filter-brand\";\r\n  static const String dependentFilter = \"$baseUrl/search/dependent-filter\";\r\n  static const String addAndSellVehicles = \"$baseUrl/vehicle/add-vehicle\";\r\n  static const String removeWishListVehicle =\r\n      \"$baseUrl/vehicle/remove-wishlist\";\r\n  static const String addWishlistWishListVehicle =\r\n      \"$baseUrl/vehicle/add-wishlist\";\r\n  static const String addVehicleInquiry = \"$baseUrl/vehicle/add-inquiry\";\r\n  static const String allVehicleInquiry = \"$baseUrl/vehicle/all-inquires\";\r\n  static const String allVehicleNameByBrand =\r\n      \"$baseUrl/vehicle/models-related-brands?brandId=\";\r\n  static const String allListedVehicles =\r\n      \"$baseUrl/vehicle/all-vehicle-listing\";\r\n  static const String priceLowAndHigh = \"$baseUrl/vehicle/sort-by-price\";\r\n  static const String allAuction = \"$baseUrl/auction/all-auctions\";\r\n  static const String oneAuction = \"$baseUrl/auction/one-auction?auctionId=\";\r\n  static const String placeABid = \"$baseUrl/auction/place-bid?auctionId=\";\r\n  static const String bidHistory = \"$baseUrl/auction/user-based-bids\";\r\n  static const String orderCreation = \"$baseUrl/auction/auctions-entry-Payment\";\r\n  static const String paymentVerify =\r\n      \"$baseUrl/auction/auctions-entry-Payment-verify\";\r\n\r\n  static const String methodPOST = \"post\";\r\n  static const String methodGET = \"get\";\r\n  static const String methodPUT = \"put\";\r\n  static const String methodDELETE = \"delete\";\r\n  static const String error = \"Error\";\r\n  static const String success = \"Success\";\r\n  static const String message = \"Message\";\r\n  static const String loginPref = \"loginPref\";\r\n  static const String warning = \"Warning\";\r\n}\r\n"
+        }
+    ]
+}
